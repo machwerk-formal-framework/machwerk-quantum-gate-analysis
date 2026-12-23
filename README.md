@@ -80,3 +80,9 @@ Stefan Schwarz (2026). *MACHWERK: Formale Bedingungen physikalischer Beschreibba
 - [Reproduction material in the Formal Core](https://github.com/machwerk-formal-framework/machwerk-relational-physics/tree/v2.0.0/reproduction)
 
 The Zenodo monograph is CC BY 4.0. The Python files are a standalone research companion derived from the versioned reproduction implementation, with the additional documented model and contrast interfaces.
+
+## License and contributions
+
+The software and original repository documentation are released under the [MIT License](LICENSE). The monograph and cited external research data retain their respective licenses and attribution requirements. Issues, reproducible counterexamples and pull requests are welcome.
+
+For reusable general-purpose graph and finite identifiability tools, see [MACHWERK Relational Python](https://github.com/machwerk-formal-framework/machwerk-relational-python).
