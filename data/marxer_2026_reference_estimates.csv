@@ -1,0 +1,16 @@
+reference,location,quantity,value,uncertainty,unit,interpretation
+arXiv:2508.16437v1,figure 3a,CZ_block_error_n1,0.00057,0.00007,dimensionless,experiment-derived fit estimate
+arXiv:2508.16437v1,figure 3a,CZ_block_error_n3,0.002,0.0001,dimensionless,experiment-derived fit estimate
+arXiv:2508.16437v1,figure 3a,CZ_block_error_n5,0.004,0.0001,dimensionless,experiment-derived fit estimate
+arXiv:2508.16437v1,figure 3c,CZ_mean_40h,0.00065,0.00002,dimensionless,standard error of mean
+arXiv:2508.16437v1,appendix H,tau,0.033,,microsecond,optimized gate duration
+arXiv:2508.16437v1,appendix H,Q1_T1,63,,microsecond,rounded effective parameter
+arXiv:2508.16437v1,appendix H,Q1_Tphi1,157,,microsecond,rounded effective parameter
+arXiv:2508.16437v1,appendix H,Q1_Tphi2,12,,microsecond,rounded effective parameter
+arXiv:2508.16437v1,appendix H,Q2_T1,83,,microsecond,rounded effective parameter
+arXiv:2508.16437v1,appendix H,Q2_Tphi1,145,,microsecond,rounded effective parameter
+arXiv:2508.16437v1,appendix H,Q2_Tphi2,83,,microsecond,rounded effective parameter
+arXiv:2508.16437v1,appendix H,incoherent_error,0.00062,,dimensionless,model-based estimate reported in paper
+arXiv:2508.16437v1,section V.B,total_leakage,0.0001,,dimensionless,experiment-derived estimate
+arXiv:2508.16437v1,section III.C,PALEA_angle,0.383,0.002,rad,fit estimate at illustrative unoptimized point
+arXiv:2508.16437v1,section V.B,SWAP_angle,0.0198,0.0006,rad,fit estimate
