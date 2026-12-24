@@ -2,7 +2,9 @@
 
 **Python tools for structural identifiability, model discrimination and experimental design in repeated phase-channel measurements.**
 
-An independent research companion to Stefan Schwarz's *MACHWERK*, second mathematically revised edition, [DOI 10.5281/zenodo.25557750](https://doi.org/10.5281/zenodo.25557750) (450 pp., German, open access).
+An independent research companion to Stefan Schwarz's *MACHWERK*, second expanded edition, [DOI 10.5281/zenodo.25557750](https://doi.org/10.5281/zenodo.25557750) (450 pp., German, open access).
+
+**Hardcover (second expanded edition):** 458 pages · ISBN 979-8-1563-2007-3 · [Amazon](https://www.amazon.de/dp/B0HXLKZNP7)
 
 The [Formal Core v2.0.0](https://github.com/machwerk-formal-framework/machwerk-relational-physics/releases/tag/v2.0.0) defines the underlying mathematical framework. This repository provides a reproducible, application-focused Python interface for the final quantum computing research case. It does not duplicate the monograph or claim arbitrary quantum process reconstruction.
 
@@ -73,7 +75,7 @@ The scripts are finite checks and scoped model calculations. Neither passing tes
 
 ## Citation and relationship to MACHWERK
 
-Stefan Schwarz (2026). *MACHWERK: Formale Bedingungen physikalischer Beschreibbarkeit und Three-Reaction Dynamics*. Second, mathematically revised edition. Zenodo. [10.5281/zenodo.25557750](https://doi.org/10.5281/zenodo.25557750).
+Stefan Schwarz (2026). *MACHWERK: Formale Bedingungen physikalischer Beschreibbarkeit und Three-Reaction Dynamics*. Second, expanded edition. Zenodo. [10.5281/zenodo.25557750](https://doi.org/10.5281/zenodo.25557750).
 
 - [Author ORCID](https://orcid.org/0009-0002-2093-8525)
 - [Formal Core release v2.0.0](https://github.com/machwerk-formal-framework/machwerk-relational-physics/releases/tag/v2.0.0)
